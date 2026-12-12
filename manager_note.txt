@@ -1,0 +1,11 @@
+Manager note — July to September 2026
+
+Referral is the strongest source overall, with 13 hires from 121 applications, or 10.7 hires per 100 applications. That result does not hold for every role. Referral leads Design and Marketing, while Search leads Data, College leads Operations, and Email leads Software. Finance has only one hire, so that comparison is less reliable.
+
+Applicants who completed all four application steps were shortlisted much more often: 48.4% compared with 9.3% for applicants who completed fewer than four steps. That is a 39.1 percentage-point difference. This is an association in the data, not proof that completing the steps causes shortlisting.
+
+Response times also differ by pay status. The median first reply was 3 days for paid roles and 7 days for unpaid roles. The share with no reply recorded was 13.1% for paid roles versus 29.6% for unpaid roles.
+
+For next month, I would use role-specific sourcing rather than pushing one channel everywhere. I would also look at setting a response-time target, especially for unpaid roles, because the no-reply gap is large.
+
+I removed 6 duplicate application records and standardized inconsistent work-mode labels. I kept 15 missing source values as "unknown" instead of guessing. Blank reply times were treated as no reply recorded yet.
