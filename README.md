@@ -22,29 +22,30 @@ This work sample uses the July–September 2026 application dataset to answer th
 
 ### Files
 
-- `job-board-applications.csv` — original dataset supplied for the work sample.
-- `analysis.py` — Python/pandas script that cleans the data, calculates the results and creates the Q3 chart.
-- `cleaned_applications.csv` — cleaned output from the script.
-- `q3_paid_vs_unpaid_response.png` — chart used in the submission.
-- `analysis_workbook.xlsx` — workbook with analysis outputs.
-- `manager_note.txt` — short note written for the manager.
+- `analysis.py` — Python/pandas analysis.
+- `results.md` — answers and supporting figures.
+- `q3_paid_vs_unpaid_response.svg` — chart for Question 3.
+- `manager_note.txt` — manager-ready summary.
+- `requirements.txt` — Python packages used.
+
+The original CSV is the public dataset supplied with the work sample. The script reads that source directly.
 
 ### Run it
 
 ```bash
-pip install pandas matplotlib
+pip install -r requirements.txt
 python analysis.py
 ```
 
-The script reads `job-board-applications.csv` from the same folder and recreates the cleaned CSV and chart.
+The script reads the supplied CSV URL, recreates `cleaned_applications.csv`, prints the results and recreates the chart.
 
 ### Method notes
 
-Hire rate is calculated as hires / applications × 100.
+Hire rate = hires / applications × 100.
 
-For Q2, the comparison is between `steps_done = 4` and `steps_done < 4`. This shows an association; it does not prove that completing all four steps causes shortlisting.
+Q2 compares shortlist rate for `steps_done = 4` vs `steps_done < 4`. This shows an association; it does not prove that completing all four steps causes shortlisting.
 
-For Q3, median reply time is calculated only for applications with a recorded reply. The no-reply percentage is reported separately.
+Q3 uses median reply time among applications with a recorded reply and reports the no-reply share separately.
 
 ### Tool-use disclosure
 
