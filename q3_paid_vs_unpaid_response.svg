@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="55" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="700">Paid vs unpaid roles: reply time</text>
+<text x="55" y="78" font-family="Arial, sans-serif" font-size="15">Median days to first reply</text>
+<line x1="90" y1="440" x2="625" y2="440" stroke="#333" stroke-width="1"/>
+<line x1="90" y1="120" x2="90" y2="440" stroke="#333" stroke-width="1"/>
+<text x="63" y="444" font-family="Arial" font-size="13">0</text>
+<text x="63" y="364" font-family="Arial" font-size="13">2</text>
+<text x="63" y="284" font-family="Arial" font-size="13">4</text>
+<text x="63" y="204" font-family="Arial" font-size="13">6</text>
+<text x="63" y="124" font-family="Arial" font-size="13">8</text>
+<rect x="190" y="320" width="130" height="120" fill="#777"/>
+<rect x="430" y="160" width="130" height="280" fill="#777"/>
+<text x="230" y="305" font-family="Arial" font-size="16">3 days</text>
+<text x="470" y="145" font-family="Arial" font-size="16">7 days</text>
+<text x="230" y="470" font-family="Arial" font-size="16">Paid</text>
+<text x="470" y="470" font-family="Arial" font-size="16">Unpaid</text>
+<text x="690" y="150" font-family="Arial" font-size="16" font-weight="700">No reply recorded</text>
+<text x="690" y="185" font-family="Arial" font-size="15">Paid: 13.1%</text>
+<text x="690" y="220" font-family="Arial" font-size="15">Unpaid: 29.6%</text>
+</svg>
